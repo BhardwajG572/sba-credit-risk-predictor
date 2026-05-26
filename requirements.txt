@@ -1,0 +1,24 @@
+# Core ML Stack (NumPy 1.x Compatible)
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.3.2
+xgboost==2.0.3
+category-encoders==2.6.3
+joblib==1.5.3
+statsmodels==0.14.2
+shap==0.44.1
+
+# API & Serving
+fastapi==0.115.12
+uvicorn==0.37.0
+pydantic==2.10.6
+python-multipart==0.0.28
+
+# Visualization & Frontend
+matplotlib==3.8.4
+streamlit==1.38.0
+
+# Critical Fixes for Compatibility
+protobuf<5.0.0
+pillow<11.0.0
+scipy<1.14.0

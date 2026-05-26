@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  # The FastAPI Backend Microservice
+  api:
+    image: sba-credit-risk-api:v1
+    container_name: sba_backend_api
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONDONTWRITEBYTECODE=1
+      - PYTHONUNBUFFERED=1
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  # The Streamlit Frontend Dashboard UI
+  frontend:
+    image: sba-credit-risk-api:v1
+    container_name: sba_streamlit_ui
+    ports:
+      - "8501:8501"
+    command: ["streamlit", "run", "streamlit_app/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    depends_on:
+      api:
+        condition: service_healthy # Launches UI only when backend finishes loading the model

@@ -1,0 +1,16 @@
+[project]
+name = "sba-final"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "category-encoders>=2.9.0",
+    "fastapi>=0.136.1",
+    "matplot>=0.1.9",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.8.0",
+    "shap>=0.51.0",
+    "uvicorn>=0.46.0",
+    "xgboost>=3.2.0",
+]
