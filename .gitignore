@@ -65,7 +65,8 @@ Thumbs.db
 # ─────────────────────────────────────────────────────────────────
 # Project-Specific (SBA Credit Risk)
 # ─────────────────────────────────────────────────────────────────
-
+# Data files (use sample or download separately)
+data/SBA_cleaned_new_dev.csv
 
 # Generated artifacts (recreate by running training_pipeline.py)
 artifacts/
